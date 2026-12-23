@@ -2,9 +2,11 @@
 
 A responsive, futuristic portfolio website built with plain HTML, CSS, and JavaScript.
 
-## Preview
+## Live website
 
-Open `index.html` in a browser, or enable GitHub Pages for the repository.
+Once GitHub Pages is enabled, the site will be published at:
+
+https://testplume01-star.github.io/futuristic-3d-portfolio/
 
 ## Features
 
@@ -15,10 +17,11 @@ Open `index.html` in a browser, or enable GitHub Pages for the repository.
 - Mobile-friendly layout
 - No dependencies or build step
 
-## GitHub Pages
+## Deployment
+
+The included GitHub Actions workflow deploys the repository to GitHub Pages whenever `main` is updated.
 
 1. Open the repository **Settings**.
 2. Select **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)` folder.
-5. Save.
+3. Under **Build and deployment**, choose **GitHub Actions**.
+4. Run or wait for the **Deploy portfolio to GitHub Pages** workflow.
